@@ -1,0 +1,578 @@
+date,description,amount,direction,balance
+2026-09-07T07:37:00,Kombi transport fare Harare CBD,3.27,out,416.73
+2026-09-07T07:47:17,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,9.36,in,426.09
+2026-09-07T09:05:00,Econet Airtime & Data Bundle self,2.66,out,423.43
+2026-09-07T18:06:43,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,25.41,in,448.84
+2026-09-08T08:48:00,Payment to Mbare Wholesale Depot 0771900100 stock restock,100.38,out,348.46
+2026-09-08T13:14:28,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,10.68,in,359.14
+2026-09-08T15:12:45,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,20.83,in,379.97
+2026-09-09T10:36:00,ZESA Prepaid Electricity Token,11.54,out,368.43
+2026-09-09T11:09:13,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,6.45,in,374.88
+2026-09-09T13:05:35,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,23.91,in,398.79
+2026-09-09T13:06:22,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,18.49,in,417.28
+2026-09-09T15:56:00,Kombi transport fare Harare CBD,4.59,out,412.69
+2026-09-09T19:02:46,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,16.87,in,429.56
+2026-09-10T07:42:14,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,27.65,in,457.21
+2026-09-10T10:55:06,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,10.67,in,467.88
+2026-09-10T18:40:00,Groceries & personal household items,13.51,out,454.37
+2026-09-11T07:51:20,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,13.03,in,467.40
+2026-09-11T10:13:00,Payment to Delta Beverages Agent 0712900300 stock restock,87.45,out,379.95
+2026-09-11T11:15:00,Econet Airtime & Data Bundle self,4.23,out,375.72
+2026-09-11T11:59:40,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,21.71,in,397.43
+2026-09-11T12:22:13,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,13.01,in,410.44
+2026-09-11T15:46:15,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,18.87,in,429.31
+2026-09-11T16:13:00,EcoCash Merchant Commission payout,21.13,in,450.44
+2026-09-11T16:29:00,Kombi transport fare Harare CBD,2.43,out,448.01
+2026-09-11T17:20:53,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,11.87,in,459.88
+2026-09-11T17:41:04,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,24.05,in,483.93
+2026-09-12T07:55:07,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,23.82,in,507.75
+2026-09-12T10:08:32,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,7.73,in,515.48
+2026-09-12T13:38:29,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,12.54,in,528.02
+2026-09-12T15:55:00,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,26.62,in,554.64
+2026-09-12T17:56:34,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,28.06,in,582.70
+2026-09-12T18:37:27,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,16.98,in,599.68
+2026-09-12T19:43:27,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,6.91,in,606.59
+2026-09-13T08:18:27,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,14.89,in,621.48
+2026-09-13T08:23:00,Kombi transport fare Harare CBD,4.29,out,617.19
+2026-09-13T11:53:40,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,18.62,in,635.81
+2026-09-13T18:56:46,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,27.33,in,663.14
+2026-09-13T19:11:32,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,24.89,in,688.03
+2026-09-14T09:56:00,Payment to Delta Beverages Agent 0712900300 stock restock,116.55,out,571.48
+2026-09-14T12:56:53,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,9.75,in,581.23
+2026-09-14T16:20:31,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,6.68,in,587.91
+2026-09-15T14:10:00,Kombi transport fare Harare CBD,2.80,out,585.11
+2026-09-15T15:49:08,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,19.83,in,604.94
+2026-09-15T18:27:00,Econet Airtime & Data Bundle self,4.89,out,600.05
+2026-09-15T18:31:52,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,27.47,in,627.52
+2026-09-15T18:59:00,Groceries & personal household items,10.85,out,616.67
+2026-09-16T10:04:21,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.12,in,634.79
+2026-09-16T10:14:00,ZESA Prepaid Electricity Token,14.71,out,620.08
+2026-09-16T14:57:33,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,6.90,in,626.98
+2026-09-16T18:19:25,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,19.60,in,646.58
+2026-09-17T07:55:21,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,16.34,in,662.92
+2026-09-17T08:45:40,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,9.49,in,672.41
+2026-09-17T08:46:00,Kombi transport fare Harare CBD,4.81,out,667.60
+2026-09-17T10:42:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,68.93,out,598.67
+2026-09-18T08:42:27,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,17.71,in,616.38
+2026-09-18T10:50:30,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,10.71,in,627.09
+2026-09-18T14:15:55,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.29,in,645.38
+2026-09-18T14:55:46,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,25.20,in,670.58
+2026-09-18T15:06:03,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,34.98,in,705.56
+2026-09-18T15:28:08,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,10.50,in,716.06
+2026-09-18T17:06:03,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,26.85,in,742.91
+2026-09-18T19:55:06,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,10.75,in,753.66
+2026-09-19T08:12:00,Kombi transport fare Harare CBD,2.89,out,750.77
+2026-09-19T08:59:48,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,9.99,in,760.76
+2026-09-19T09:24:00,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,12.96,in,773.72
+2026-09-19T09:37:00,Econet Airtime & Data Bundle self,4.21,out,769.51
+2026-09-19T14:30:13,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,32.07,in,801.58
+2026-09-19T18:50:35,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,26.55,in,828.13
+2026-09-19T19:50:29,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,17.69,in,845.82
+2026-09-20T08:54:00,Payment to Mbare Wholesale Depot 0771900100 stock restock,59.45,out,786.37
+2026-09-20T15:58:54,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,7.78,in,794.15
+2026-09-20T18:04:00,Groceries & personal household items,12.08,out,782.07
+2026-09-20T18:20:03,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.02,in,800.09
+2026-09-21T11:15:00,Kombi transport fare Harare CBD,2.80,out,797.29
+2026-09-21T13:07:56,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,9.91,in,807.20
+2026-09-21T16:02:39,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,14.06,in,821.26
+2026-09-21T16:13:00,EcoCash Merchant Commission payout,18.70,in,839.96
+2026-09-21T16:36:33,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,26.43,in,866.39
+2026-09-22T16:06:04,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,9.12,in,875.51
+2026-09-22T17:41:19,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,11.59,in,887.10
+2026-09-22T19:59:04,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,15.00,in,902.10
+2026-09-23T07:47:00,Kombi transport fare Harare CBD,3.66,out,898.44
+2026-09-23T08:56:00,Payment to Mbare Wholesale Depot 0771900100 stock restock,72.19,out,826.25
+2026-09-23T09:59:22,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,25.10,in,851.35
+2026-09-23T10:45:00,ZESA Prepaid Electricity Token,12.74,out,838.61
+2026-09-23T12:18:10,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,24.01,in,862.62
+2026-09-23T13:18:00,Econet Airtime & Data Bundle self,3.81,out,858.81
+2026-09-23T17:52:35,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,26.36,in,885.17
+2026-09-23T18:19:39,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,16.69,in,901.86
+2026-09-24T13:53:17,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,4.09,in,905.95
+2026-09-24T14:35:45,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,17.46,in,923.41
+2026-09-24T15:31:16,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,6.22,in,929.63
+2026-09-24T19:08:40,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,7.88,in,937.51
+2026-09-25T07:19:23,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,31.97,in,969.48
+2026-09-25T08:56:44,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,21.37,in,990.85
+2026-09-25T10:43:15,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,8.08,in,998.93
+2026-09-25T12:37:35,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,17.89,in,1016.82
+2026-09-25T17:09:00,Kombi transport fare Harare CBD,4.78,out,1012.04
+2026-09-25T18:15:00,Groceries & personal household items,13.78,out,998.26
+2026-09-25T19:35:56,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,34.22,in,1032.48
+2026-09-26T08:24:55,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,30.76,in,1063.24
+2026-09-26T09:25:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,73.11,out,990.13
+2026-09-26T10:12:52,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,15.49,in,1005.62
+2026-09-26T13:01:11,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,32.73,in,1038.35
+2026-09-26T19:15:17,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,28.62,in,1066.97
+2026-09-26T19:55:14,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,5.71,in,1072.68
+2026-09-26T19:59:26,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,30.92,in,1103.60
+2026-09-27T08:56:16,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,22.42,in,1126.02
+2026-09-27T11:02:06,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,18.04,in,1144.06
+2026-09-27T14:07:00,Kombi transport fare Harare CBD,3.16,out,1140.90
+2026-09-27T17:53:34,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,33.18,in,1174.08
+2026-09-27T18:12:00,Econet Airtime & Data Bundle self,2.76,out,1171.32
+2026-09-27T18:50:20,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,23.19,in,1194.51
+2026-09-27T19:17:22,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,20.28,in,1214.79
+2026-09-28T07:33:59,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,25.61,in,1240.40
+2026-09-28T08:42:58,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,23.69,in,1264.09
+2026-09-28T15:19:42,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,14.79,in,1278.88
+2026-09-28T16:36:19,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,21.44,in,1300.32
+2026-09-28T17:24:43,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,32.08,in,1332.40
+2026-09-28T17:54:07,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,32.00,in,1364.40
+2026-09-28T18:18:35,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,10.76,in,1375.16
+2026-09-28T18:47:42,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,15.93,in,1391.09
+2026-09-29T09:09:00,Kombi transport fare Harare CBD,2.07,out,1389.02
+2026-09-29T09:43:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,69.60,out,1319.42
+2026-09-29T11:18:13,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,28.57,in,1347.99
+2026-09-29T15:42:40,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,15.06,in,1363.05
+2026-09-29T16:41:20,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,18.25,in,1381.30
+2026-09-29T17:13:32,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,28.81,in,1410.11
+2026-09-29T19:47:10,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,7.54,in,1417.65
+2026-09-30T07:35:15,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.69,in,1436.34
+2026-09-30T07:57:48,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,28.35,in,1464.69
+2026-09-30T10:11:51,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,20.54,in,1485.23
+2026-09-30T10:51:00,ZESA Prepaid Electricity Token,13.72,out,1471.51
+2026-09-30T14:25:15,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,24.68,in,1496.19
+2026-09-30T14:39:54,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.66,in,1514.85
+2026-09-30T17:36:12,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,25.89,in,1540.74
+2026-09-30T18:33:00,Groceries & personal household items,14.89,out,1525.85
+2026-10-01T09:15:00,Tuckshop Rent payment to Landlord 0778000111,95.00,out,1430.85
+2026-10-01T09:47:55,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,14.80,in,1445.65
+2026-10-01T10:45:00,Econet Airtime & Data Bundle self,2.86,out,1442.79
+2026-10-01T15:27:53,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,14.70,in,1457.49
+2026-10-01T16:15:00,Kombi transport fare Harare CBD,2.82,out,1454.67
+2026-10-01T16:49:00,EcoCash Merchant Commission payout,17.21,in,1471.88
+2026-10-01T19:15:53,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,10.66,in,1482.54
+2026-10-01T19:57:28,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,23.56,in,1506.10
+2026-10-02T07:22:19,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,30.60,in,1536.70
+2026-10-02T07:54:56,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,16.41,in,1553.11
+2026-10-02T09:14:24,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,9.58,in,1562.69
+2026-10-02T10:04:26,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,14.93,in,1577.62
+2026-10-02T11:34:00,Payment to Delta Beverages Agent 0712900300 stock restock,102.75,out,1474.87
+2026-10-02T12:20:57,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,7.42,in,1482.29
+2026-10-02T13:57:49,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,33.38,in,1515.67
+2026-10-02T14:26:03,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,29.99,in,1545.66
+2026-10-03T09:29:00,Kombi transport fare Harare CBD,2.98,out,1542.68
+2026-10-03T13:21:42,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,28.94,in,1571.62
+2026-10-03T14:11:03,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,16.37,in,1587.99
+2026-10-03T14:14:17,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,19.57,in,1607.56
+2026-10-03T16:34:01,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,22.76,in,1630.32
+2026-10-03T17:01:05,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,17.86,in,1648.18
+2026-10-03T18:10:53,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,32.59,in,1680.77
+2026-10-04T08:30:01,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,16.95,in,1697.72
+2026-10-04T10:53:01,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,7.66,in,1705.38
+2026-10-04T11:48:53,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,10.05,in,1715.43
+2026-10-04T12:14:41,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,22.75,in,1738.18
+2026-10-04T17:02:48,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,26.79,in,1764.97
+2026-10-05T09:19:00,Payment to Mbare Wholesale Depot 0771900100 stock restock,92.61,out,1672.36
+2026-10-05T10:36:00,Kombi transport fare Harare CBD,4.03,out,1668.33
+2026-10-05T11:30:00,School Fees payment Primary School,65.00,out,1603.33
+2026-10-05T14:42:07,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,26.75,in,1630.08
+2026-10-05T14:44:16,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,8.03,in,1638.11
+2026-10-05T15:25:00,Econet Airtime & Data Bundle self,4.82,out,1633.29
+2026-10-05T16:47:45,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,22.67,in,1655.96
+2026-10-05T18:12:00,Groceries & personal household items,6.68,out,1649.28
+2026-10-06T08:44:49,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,24.41,in,1673.69
+2026-10-06T12:34:27,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,12.89,in,1686.58
+2026-10-06T16:51:07,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,22.78,in,1709.36
+2026-10-07T07:54:26,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,6.53,in,1715.89
+2026-10-07T10:37:00,ZESA Prepaid Electricity Token,12.15,out,1703.74
+2026-10-07T11:39:51,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,22.59,in,1726.33
+2026-10-07T12:40:57,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,20.98,in,1747.31
+2026-10-07T13:11:46,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,27.17,in,1774.48
+2026-10-07T13:27:00,Kombi transport fare Harare CBD,4.48,out,1770.00
+2026-10-08T07:31:54,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,8.36,in,1778.36
+2026-10-08T08:17:56,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,9.85,in,1788.21
+2026-10-08T09:22:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,77.12,out,1711.09
+2026-10-08T14:36:39,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,13.10,in,1724.19
+2026-10-09T10:19:00,Kombi transport fare Harare CBD,2.75,out,1721.44
+2026-10-09T10:46:00,Econet Airtime & Data Bundle self,2.58,out,1718.86
+2026-10-09T14:35:33,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,17.77,in,1736.63
+2026-10-09T15:00:33,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,7.57,in,1744.20
+2026-10-09T18:15:19,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,22.45,in,1766.65
+2026-10-09T18:26:31,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,27.74,in,1794.39
+2026-10-09T18:30:41,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,19.72,in,1814.11
+2026-10-09T18:35:21,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,26.09,in,1840.20
+2026-10-09T19:01:05,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,11.65,in,1851.85
+2026-10-10T07:45:34,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,13.23,in,1865.08
+2026-10-10T10:18:14,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,10.38,in,1875.46
+2026-10-10T10:47:30,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,26.74,in,1902.20
+2026-10-10T18:03:00,Groceries & personal household items,10.98,out,1891.22
+2026-10-10T18:34:48,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,10.55,in,1901.77
+2026-10-10T19:33:38,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,34.42,in,1936.19
+2026-10-11T07:36:18,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,15.49,in,1951.68
+2026-10-11T08:25:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,59.82,out,1891.86
+2026-10-11T12:11:03,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,26.59,in,1918.45
+2026-10-11T16:30:00,EcoCash Merchant Commission payout,13.14,in,1931.59
+2026-10-11T16:43:00,Kombi transport fare Harare CBD,2.16,out,1929.43
+2026-10-11T17:55:48,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,6.46,in,1935.89
+2026-10-12T08:35:48,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,18.55,in,1954.44
+2026-10-12T19:36:19,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,27.85,in,1982.29
+2026-10-12T19:39:14,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,13.13,in,1995.42
+2026-10-13T08:10:15,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,17.25,in,2012.67
+2026-10-13T09:00:26,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,20.54,in,2033.21
+2026-10-13T11:55:37,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,11.33,in,2044.54
+2026-10-13T13:18:00,Kombi transport fare Harare CBD,2.10,out,2042.44
+2026-10-13T13:45:00,Econet Airtime & Data Bundle self,2.85,out,2039.59
+2026-10-13T16:03:39,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,6.38,in,2045.97
+2026-10-13T19:13:40,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,10.35,in,2056.32
+2026-10-14T08:43:14,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,22.91,in,2079.23
+2026-10-14T09:04:03,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,23.02,in,2102.25
+2026-10-14T10:44:00,ZESA Prepaid Electricity Token,13.22,out,2089.03
+2026-10-14T11:07:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,99.76,out,1989.27
+2026-10-14T15:14:41,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,25.80,in,2015.07
+2026-10-14T16:47:52,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,26.11,in,2041.18
+2026-10-14T17:37:42,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,14.20,in,2055.38
+2026-10-15T07:56:27,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,11.74,in,2067.12
+2026-10-15T11:01:05,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,27.09,in,2094.21
+2026-10-15T15:02:00,Kombi transport fare Harare CBD,4.29,out,2089.92
+2026-10-15T15:34:31,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,5.93,in,2095.85
+2026-10-15T16:37:01,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,23.71,in,2119.56
+2026-10-15T18:11:00,Groceries & personal household items,10.23,out,2109.33
+2026-10-16T07:12:33,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,23.68,in,2133.01
+2026-10-16T07:42:55,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,18.86,in,2151.87
+2026-10-16T11:11:37,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,24.04,in,2175.91
+2026-10-16T11:20:07,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,30.95,in,2206.86
+2026-10-16T12:42:06,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,14.89,in,2221.75
+2026-10-16T14:05:30,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,17.25,in,2239.00
+2026-10-16T18:31:18,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,33.36,in,2272.36
+2026-10-16T19:35:02,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,7.64,in,2280.00
+2026-10-17T08:29:07,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,29.96,in,2309.96
+2026-10-17T09:29:00,Payment to Delta Beverages Agent 0712900300 stock restock,64.40,out,2245.56
+2026-10-17T09:58:00,Kombi transport fare Harare CBD,3.80,out,2241.76
+2026-10-17T11:26:53,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,34.41,in,2276.17
+2026-10-17T11:55:00,Econet Airtime & Data Bundle self,2.21,out,2273.96
+2026-10-17T14:59:45,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,20.27,in,2294.23
+2026-10-17T15:00:35,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,7.80,in,2302.03
+2026-10-17T15:08:59,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,18.14,in,2320.17
+2026-10-17T16:51:15,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,9.75,in,2329.92
+2026-10-17T17:28:48,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,11.11,in,2341.03
+2026-10-17T18:31:07,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,34.19,in,2375.22
+2026-10-18T07:18:46,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,24.10,in,2399.32
+2026-10-18T12:59:50,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,10.41,in,2409.73
+2026-10-18T13:29:59,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,24.87,in,2434.60
+2026-10-18T14:22:21,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,22.31,in,2456.91
+2026-10-18T16:42:31,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,14.72,in,2471.63
+2026-10-19T13:02:00,Kombi transport fare Harare CBD,2.38,out,2469.25
+2026-10-19T16:24:14,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,5.05,in,2474.30
+2026-10-19T17:50:52,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,27.54,in,2501.84
+2026-10-19T18:30:45,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,13.27,in,2515.11
+2026-10-20T08:54:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,110.40,out,2404.71
+2026-10-20T08:55:54,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,6.39,in,2411.10
+2026-10-20T11:21:39,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,13.54,in,2424.64
+2026-10-20T14:00:46,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,13.84,in,2438.48
+2026-10-20T17:09:04,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,22.76,in,2461.24
+2026-10-20T18:54:00,Groceries & personal household items,10.80,out,2450.44
+2026-10-21T07:39:04,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,19.15,in,2469.59
+2026-10-21T08:48:40,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,24.94,in,2494.53
+2026-10-21T10:22:00,ZESA Prepaid Electricity Token,13.00,out,2481.53
+2026-10-21T10:57:00,Kombi transport fare Harare CBD,2.09,out,2479.44
+2026-10-21T11:14:47,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,14.42,in,2493.86
+2026-10-21T14:50:00,Econet Airtime & Data Bundle self,2.17,out,2491.69
+2026-10-21T16:28:00,EcoCash Merchant Commission payout,13.66,in,2505.35
+2026-10-21T17:45:56,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,24.94,in,2530.29
+2026-10-22T09:10:11,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.63,in,2548.92
+2026-10-22T10:33:26,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,20.36,in,2569.28
+2026-10-22T13:39:43,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,15.94,in,2585.22
+2026-10-23T10:01:00,Kombi transport fare Harare CBD,4.93,out,2580.29
+2026-10-23T10:29:40,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,18.79,in,2599.08
+2026-10-23T10:36:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,119.52,out,2479.56
+2026-10-23T12:37:19,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,33.86,in,2513.42
+2026-10-23T13:54:30,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,12.12,in,2525.54
+2026-10-23T17:00:57,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,32.04,in,2557.58
+2026-10-23T17:34:10,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.25,in,2575.83
+2026-10-23T18:16:29,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,10.98,in,2586.81
+2026-10-24T07:58:38,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,19.90,in,2606.71
+2026-10-24T09:40:06,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,24.39,in,2631.10
+2026-10-24T11:00:36,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,28.35,in,2659.45
+2026-10-24T11:49:51,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,23.21,in,2682.66
+2026-10-24T11:50:28,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,22.39,in,2705.05
+2026-10-24T12:14:40,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,23.63,in,2728.68
+2026-10-24T17:48:46,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,25.43,in,2754.11
+2026-10-24T18:08:05,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,14.80,in,2768.91
+2026-10-25T09:12:08,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,31.29,in,2800.20
+2026-10-25T11:47:55,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,29.13,in,2829.33
+2026-10-25T11:58:52,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,34.02,in,2863.35
+2026-10-25T12:33:32,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,29.91,in,2893.26
+2026-10-25T14:04:09,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,30.80,in,2924.06
+2026-10-25T14:06:00,Econet Airtime & Data Bundle self,4.02,out,2920.04
+2026-10-25T14:23:43,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,25.17,in,2945.21
+2026-10-25T15:24:00,Kombi transport fare Harare CBD,4.47,out,2940.74
+2026-10-25T18:30:00,Groceries & personal household items,6.23,out,2934.51
+2026-10-25T18:43:25,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,15.97,in,2950.48
+2026-10-25T19:25:00,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,21.10,in,2971.58
+2026-10-26T08:08:02,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,14.13,in,2985.71
+2026-10-26T09:24:29,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,25.11,in,3010.82
+2026-10-26T11:39:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,116.04,out,2894.78
+2026-10-26T14:07:06,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,31.62,in,2926.40
+2026-10-26T14:58:44,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,24.48,in,2950.88
+2026-10-26T16:14:41,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,24.06,in,2974.94
+2026-10-26T18:09:56,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,24.65,in,2999.59
+2026-10-26T18:44:34,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,22.62,in,3022.21
+2026-10-27T07:44:23,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,18.30,in,3040.51
+2026-10-27T09:50:36,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,7.06,in,3047.57
+2026-10-27T10:54:23,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,34.43,in,3082.00
+2026-10-27T12:34:57,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,15.76,in,3097.76
+2026-10-27T13:17:12,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,33.47,in,3131.23
+2026-10-27T14:05:42,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,24.25,in,3155.48
+2026-10-27T14:13:00,Kombi transport fare Harare CBD,3.76,out,3151.72
+2026-10-27T16:01:03,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,12.31,in,3164.03
+2026-10-28T07:11:16,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,8.80,in,3172.83
+2026-10-28T08:42:55,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,8.95,in,3181.78
+2026-10-28T09:08:34,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,28.96,in,3210.74
+2026-10-28T10:28:00,ZESA Prepaid Electricity Token,16.22,out,3194.52
+2026-10-28T12:49:09,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,5.09,in,3199.61
+2026-10-28T12:50:50,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,22.67,in,3222.28
+2026-10-28T13:33:07,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,6.91,in,3229.19
+2026-10-29T09:04:00,Payment to Mbare Wholesale Depot 0771900100 stock restock,72.88,out,3156.31
+2026-10-29T13:27:43,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,19.71,in,3176.02
+2026-10-29T14:04:57,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,14.66,in,3190.68
+2026-10-29T14:24:00,Econet Airtime & Data Bundle self,4.98,out,3185.70
+2026-10-29T14:32:14,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,6.30,in,3192.00
+2026-10-29T14:41:01,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,34.96,in,3226.96
+2026-10-29T16:37:00,Kombi transport fare Harare CBD,3.65,out,3223.31
+2026-10-29T19:58:55,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,20.64,in,3243.95
+2026-10-30T08:05:53,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,7.80,in,3251.75
+2026-10-30T10:26:21,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,16.96,in,3268.71
+2026-10-30T11:23:09,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,32.69,in,3301.40
+2026-10-30T14:32:38,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,7.98,in,3309.38
+2026-10-30T18:06:00,Groceries & personal household items,12.70,out,3296.68
+2026-10-30T18:06:20,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,14.38,in,3311.06
+2026-10-30T18:07:54,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,24.53,in,3335.59
+2026-10-30T19:35:46,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,17.90,in,3353.49
+2026-10-31T08:36:32,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,9.64,in,3363.13
+2026-10-31T12:55:42,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,31.04,in,3394.17
+2026-10-31T14:14:54,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,15.50,in,3409.67
+2026-10-31T14:49:00,Kombi transport fare Harare CBD,4.46,out,3405.21
+2026-10-31T15:23:07,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,22.22,in,3427.43
+2026-10-31T15:35:21,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,8.67,in,3436.10
+2026-10-31T16:51:00,EcoCash Merchant Commission payout,16.29,in,3452.39
+2026-10-31T18:03:18,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,14.37,in,3466.76
+2026-10-31T19:08:35,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,22.59,in,3489.35
+2026-11-01T09:15:00,Tuckshop Rent payment to Landlord 0778000111,95.00,out,3394.35
+2026-11-01T09:17:44,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,26.12,in,3420.47
+2026-11-01T10:00:00,Payment to Mbare Wholesale Depot 0771900100 stock restock,111.54,out,3308.93
+2026-11-01T16:59:42,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,10.42,in,3319.35
+2026-11-02T07:09:10,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,5.19,in,3324.54
+2026-11-02T07:17:00,Kombi transport fare Harare CBD,3.33,out,3321.21
+2026-11-02T08:09:47,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,27.32,in,3348.53
+2026-11-02T08:47:33,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,13.03,in,3361.56
+2026-11-02T12:49:36,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,6.04,in,3367.60
+2026-11-02T14:21:10,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,11.48,in,3379.08
+2026-11-02T15:31:00,Econet Airtime & Data Bundle self,3.82,out,3375.26
+2026-11-03T10:49:08,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,10.95,in,3386.21
+2026-11-03T11:13:48,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,6.73,in,3392.94
+2026-11-03T13:07:18,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,20.28,in,3413.22
+2026-11-03T13:38:03,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,8.91,in,3422.13
+2026-11-03T14:33:42,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,5.09,in,3427.22
+2026-11-04T06:27:00,Kombi transport fare Harare CBD,2.06,out,3425.16
+2026-11-04T07:31:47,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,8.22,in,3433.38
+2026-11-04T10:04:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,111.01,out,3322.37
+2026-11-04T10:58:00,ZESA Prepaid Electricity Token,10.62,out,3311.75
+2026-11-04T13:34:45,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,16.01,in,3327.76
+2026-11-04T18:20:00,Groceries & personal household items,11.18,out,3316.58
+2026-11-05T07:20:10,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,15.04,in,3331.62
+2026-11-05T08:15:27,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,13.61,in,3345.23
+2026-11-05T08:25:55,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,21.90,in,3367.13
+2026-11-05T11:30:00,School Fees payment Primary School,65.00,out,3302.13
+2026-11-05T18:40:26,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,6.76,in,3308.89
+2026-11-05T18:58:23,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,14.48,in,3323.37
+2026-11-06T08:33:32,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,32.18,in,3355.55
+2026-11-06T10:06:09,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,10.92,in,3366.47
+2026-11-06T12:22:46,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,29.45,in,3395.92
+2026-11-06T12:49:10,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,20.31,in,3416.23
+2026-11-06T15:28:00,Kombi transport fare Harare CBD,4.04,out,3412.19
+2026-11-06T16:09:48,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,7.26,in,3419.45
+2026-11-06T18:41:00,Econet Airtime & Data Bundle self,3.91,out,3415.54
+2026-11-06T19:40:31,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,27.63,in,3443.17
+2026-11-07T07:03:23,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,7.30,in,3450.47
+2026-11-07T08:39:38,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,16.53,in,3467.00
+2026-11-07T10:38:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,87.59,out,3379.41
+2026-11-07T12:32:04,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,18.85,in,3398.26
+2026-11-07T14:40:19,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,22.74,in,3421.00
+2026-11-07T14:58:51,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,24.56,in,3445.56
+2026-11-07T16:35:50,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,31.88,in,3477.44
+2026-11-07T17:20:09,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,7.05,in,3484.49
+2026-11-08T08:32:41,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,4.94,in,3489.43
+2026-11-08T14:06:51,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,27.58,in,3517.01
+2026-11-08T17:28:00,Kombi transport fare Harare CBD,4.97,out,3512.04
+2026-11-09T12:23:58,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,13.30,in,3525.34
+2026-11-09T17:41:21,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,11.91,in,3537.25
+2026-11-09T18:35:00,Groceries & personal household items,12.11,out,3525.14
+2026-11-09T19:21:43,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,5.26,in,3530.40
+2026-11-10T10:35:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,96.83,out,3433.57
+2026-11-10T11:46:54,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,27.15,in,3460.72
+2026-11-10T11:52:00,Kombi transport fare Harare CBD,2.38,out,3458.34
+2026-11-10T16:45:00,EcoCash Merchant Commission payout,21.38,in,3479.72
+2026-11-10T16:55:09,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,5.96,in,3485.68
+2026-11-10T17:05:00,Econet Airtime & Data Bundle self,3.94,out,3481.74
+2026-11-10T17:09:58,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,11.45,in,3493.19
+2026-11-10T17:44:42,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,7.09,in,3500.28
+2026-11-11T08:32:49,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,24.04,in,3524.32
+2026-11-11T09:09:04,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,24.27,in,3548.59
+2026-11-11T10:21:49,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,8.61,in,3557.20
+2026-11-11T10:39:00,ZESA Prepaid Electricity Token,11.05,out,3546.15
+2026-11-11T15:02:42,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,25.03,in,3571.18
+2026-11-11T15:23:01,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,11.41,in,3582.59
+2026-11-12T09:10:11,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,22.51,in,3605.10
+2026-11-12T10:34:15,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,27.17,in,3632.27
+2026-11-12T13:23:43,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,9.70,in,3641.97
+2026-11-12T13:57:00,Kombi transport fare Harare CBD,4.51,out,3637.46
+2026-11-12T14:39:18,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,22.81,in,3660.27
+2026-11-12T19:57:10,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,14.50,in,3674.77
+2026-11-13T08:18:05,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,13.18,in,3687.95
+2026-11-13T09:52:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,112.50,out,3575.45
+2026-11-13T09:52:12,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,9.15,in,3584.60
+2026-11-13T11:03:41,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,31.22,in,3615.82
+2026-11-13T15:09:53,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,7.75,in,3623.57
+2026-11-13T15:59:06,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,30.38,in,3653.95
+2026-11-13T17:36:28,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,28.08,in,3682.03
+2026-11-13T19:24:32,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,17.56,in,3699.59
+2026-11-14T08:53:45,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,15.06,in,3714.65
+2026-11-14T09:08:02,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,32.52,in,3747.17
+2026-11-14T10:01:00,Econet Airtime & Data Bundle self,2.77,out,3744.40
+2026-11-14T13:03:25,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,16.22,in,3760.62
+2026-11-14T13:05:23,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,5.85,in,3766.47
+2026-11-14T13:28:00,Kombi transport fare Harare CBD,3.85,out,3762.62
+2026-11-14T14:44:53,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,27.77,in,3790.39
+2026-11-14T18:53:00,Groceries & personal household items,7.35,out,3783.04
+2026-11-15T07:15:26,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,23.05,in,3806.09
+2026-11-15T07:40:32,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,9.81,in,3815.90
+2026-11-15T08:49:18,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,11.23,in,3827.13
+2026-11-15T09:18:27,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,18.76,in,3845.89
+2026-11-15T14:04:07,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,18.32,in,3864.21
+2026-11-16T11:02:00,Payment to Delta Beverages Agent 0712900300 stock restock,80.15,out,3784.06
+2026-11-16T11:16:00,Kombi transport fare Harare CBD,4.24,out,3779.82
+2026-11-16T15:23:04,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,17.06,in,3796.88
+2026-11-16T16:26:11,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,20.04,in,3816.92
+2026-11-16T19:32:35,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,13.37,in,3830.29
+2026-11-17T12:08:02,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,17.10,in,3847.39
+2026-11-17T17:06:49,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,21.64,in,3869.03
+2026-11-17T17:11:53,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,15.15,in,3884.18
+2026-11-17T19:04:22,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,21.59,in,3905.77
+2026-11-18T06:55:00,Kombi transport fare Harare CBD,3.97,out,3901.80
+2026-11-18T07:48:41,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,10.87,in,3912.67
+2026-11-18T10:27:00,ZESA Prepaid Electricity Token,17.12,out,3895.55
+2026-11-18T11:32:25,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,15.36,in,3910.91
+2026-11-18T13:07:00,Econet Airtime & Data Bundle self,4.40,out,3906.51
+2026-11-18T17:11:51,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,5.51,in,3912.02
+2026-11-18T19:12:56,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,11.57,in,3923.59
+2026-11-18T19:29:02,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,8.84,in,3932.43
+2026-11-19T08:46:27,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,14.33,in,3946.76
+2026-11-19T09:34:18,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,6.46,in,3953.22
+2026-11-19T11:10:00,Payment to Delta Beverages Agent 0712900300 stock restock,83.85,out,3869.37
+2026-11-19T12:42:18,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,14.70,in,3884.07
+2026-11-19T12:59:51,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,10.40,in,3894.47
+2026-11-19T13:21:11,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,20.61,in,3915.08
+2026-11-19T18:28:00,Groceries & personal household items,6.38,out,3908.70
+2026-11-20T07:04:42,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,17.19,in,3925.89
+2026-11-20T07:09:54,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,25.34,in,3951.23
+2026-11-20T07:36:00,Kombi transport fare Harare CBD,2.41,out,3948.82
+2026-11-20T07:38:09,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,18.50,in,3967.32
+2026-11-20T14:02:08,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,12.08,in,3979.40
+2026-11-20T15:51:47,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,9.80,in,3989.20
+2026-11-20T16:23:00,EcoCash Merchant Commission payout,15.72,in,4004.92
+2026-11-20T16:27:17,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,34.40,in,4039.32
+2026-11-20T17:23:23,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,33.48,in,4072.80
+2026-11-21T08:01:47,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,19.97,in,4092.77
+2026-11-21T09:54:04,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,10.18,in,4102.95
+2026-11-21T11:44:58,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,11.01,in,4113.96
+2026-11-21T11:45:28,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,34.89,in,4148.85
+2026-11-21T13:20:41,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,12.49,in,4161.34
+2026-11-21T13:58:35,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,12.85,in,4174.19
+2026-11-21T18:28:05,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,34.03,in,4208.22
+2026-11-22T08:12:50,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,9.68,in,4217.90
+2026-11-22T11:01:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,91.01,out,4126.89
+2026-11-22T11:29:00,Kombi transport fare Harare CBD,4.41,out,4122.48
+2026-11-22T11:57:19,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,21.08,in,4143.56
+2026-11-22T17:08:00,Econet Airtime & Data Bundle self,3.84,out,4139.72
+2026-11-22T17:22:45,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,17.20,in,4156.92
+2026-11-22T18:40:11,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,16.21,in,4173.13
+2026-11-23T08:19:25,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,21.25,in,4194.38
+2026-11-23T15:26:49,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,23.76,in,4218.14
+2026-11-24T09:20:41,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,14.80,in,4232.94
+2026-11-24T14:10:00,Payment to Mbare Wholesale Depot 0771900100 stock,45.00,out,4187.94
+2026-11-24T14:14:00,Payment to Mbare Wholesale Depot 0771900100 stock,45.00,out,4142.94
+2026-11-24T14:40:00,Kombi transport fare Harare CBD,3.76,out,4139.18
+2026-11-24T17:33:22,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,25.07,in,4164.25
+2026-11-24T18:49:00,Groceries & personal household items,14.70,out,4149.55
+2026-11-25T08:05:00,Payment to Mbare Wholesale Depot 0771900100 stock restock,116.66,out,4032.89
+2026-11-25T08:16:12,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,33.69,in,4066.58
+2026-11-25T08:32:41,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,22.75,in,4089.33
+2026-11-25T10:49:00,ZESA Prepaid Electricity Token,14.61,out,4074.72
+2026-11-25T11:08:40,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,23.43,in,4098.15
+2026-11-25T15:09:19,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,9.86,in,4108.01
+2026-11-25T15:58:55,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,29.94,in,4137.95
+2026-11-25T16:09:10,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,23.73,in,4161.68
+2026-11-25T16:21:53,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,6.24,in,4167.92
+2026-11-25T18:14:22,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,31.85,in,4199.77
+2026-11-26T09:20:55,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,14.58,in,4214.35
+2026-11-26T11:25:00,Kombi transport fare Harare CBD,2.39,out,4211.96
+2026-11-26T11:30:15,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,17.18,in,4229.14
+2026-11-26T13:30:29,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,15.21,in,4244.35
+2026-11-26T14:04:44,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,9.74,in,4254.09
+2026-11-26T14:32:00,Econet Airtime & Data Bundle self,3.68,out,4250.41
+2026-11-26T14:56:40,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,13.69,in,4264.10
+2026-11-26T19:36:26,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,24.17,in,4288.27
+2026-11-27T09:06:03,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,33.36,in,4321.63
+2026-11-27T10:13:37,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,6.46,in,4328.09
+2026-11-27T10:29:07,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,18.49,in,4346.58
+2026-11-27T14:01:05,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,20.16,in,4366.74
+2026-11-27T14:32:29,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,31.37,in,4398.11
+2026-11-27T16:26:15,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,29.40,in,4427.51
+2026-11-27T16:46:20,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,27.89,in,4455.40
+2026-11-28T08:08:06,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,16.20,in,4471.60
+2026-11-28T09:38:00,Kombi transport fare Harare CBD,3.53,out,4468.07
+2026-11-28T10:35:00,Payment to Harare Metro Cash & Carry 0772900200 stock restock,104.07,out,4364.00
+2026-11-28T11:34:00,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,17.93,in,4381.93
+2026-11-28T11:46:23,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,15.98,in,4397.91
+2026-11-28T13:03:36,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,10.84,in,4408.75
+2026-11-28T14:38:56,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,25.18,in,4433.93
+2026-11-28T15:18:04,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,20.13,in,4454.06
+2026-11-28T19:35:17,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,25.41,in,4479.47
+2026-11-29T07:02:08,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,14.99,in,4494.46
+2026-11-29T13:39:47,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,22.81,in,4517.27
+2026-11-29T14:33:29,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,23.19,in,4540.46
+2026-11-29T15:08:20,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,14.56,in,4555.02
+2026-11-29T15:20:00,Payment to Harare Metro Cash & Carry 0772900200 bulk order,380.00,out,4175.02
+2026-11-29T15:53:32,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,19.70,in,4194.72
+2026-11-29T18:36:00,Groceries & personal household items,8.70,out,4186.02
+2026-11-30T12:02:00,Econet Airtime & Data Bundle self,3.72,out,4182.30
+2026-11-30T12:09:00,Kombi transport fare Harare CBD,4.46,out,4177.84
+2026-11-30T12:21:43,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,34.40,in,4212.24
+2026-11-30T16:19:50,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,31.16,in,4243.40
+2026-11-30T16:40:00,EcoCash Merchant Commission payout,19.21,in,4262.61
+2026-11-30T17:01:38,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,12.97,in,4275.58
+2026-11-30T17:50:49,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,22.33,in,4297.91
+2026-11-30T18:03:37,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,10.12,in,4308.03
+2026-12-01T09:15:00,Tuckshop Rent payment to Landlord 0778000111,95.00,out,4213.03
+2026-12-01T10:01:28,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,14.05,in,4227.08
+2026-12-01T11:55:00,Payment to Delta Beverages Agent 0712900300 stock restock,102.28,out,4124.80
+2026-12-01T13:44:13,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,16.04,in,4140.84
+2026-12-02T10:43:00,ZESA Prepaid Electricity Token,15.15,out,4125.69
+2026-12-02T14:33:24,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,26.96,in,4152.65
+2026-12-02T14:58:34,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,17.11,in,4169.76
+2026-12-02T15:13:35,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,27.95,in,4197.71
+2026-12-02T16:49:00,Kombi transport fare Harare CBD,4.60,out,4193.11
+2026-12-03T02:35:00,Transfer to Unknown Agent 0779998887 urgent,210.00,out,3983.11
+2026-12-03T11:14:19,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,20.92,in,4004.03
+2026-12-03T15:59:59,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,10.56,in,4014.59
+2026-12-03T16:30:12,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,10.70,in,4025.29
+2026-12-03T18:45:31,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,15.52,in,4040.81
+2026-12-04T09:06:00,Payment to Delta Beverages Agent 0712900300 stock restock,103.16,out,3937.65
+2026-12-04T09:15:00,Kombi transport fare Harare CBD,2.15,out,3935.50
+2026-12-04T11:45:05,EcoCash CashIn from Tatenda Sibanda 0712333444 - shop sales,32.72,in,3968.22
+2026-12-04T13:52:22,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,13.71,in,3981.93
+2026-12-04T15:17:59,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,25.89,in,4007.82
+2026-12-04T16:43:34,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,31.87,in,4039.69
+2026-12-04T17:14:00,Econet Airtime & Data Bundle self,3.91,out,4035.78
+2026-12-04T17:16:47,EcoCash CashIn from Rumbidzai Chikwanda 0782444555 - shop sales,11.42,in,4047.20
+2026-12-04T18:03:00,Groceries & personal household items,6.90,out,4040.30
+2026-12-05T07:35:59,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,17.21,in,4057.51
+2026-12-05T09:26:56,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,33.02,in,4090.53
+2026-12-05T11:20:18,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,6.77,in,4097.30
+2026-12-05T11:30:00,School Fees payment Primary School,65.00,out,4032.30
+2026-12-05T14:30:41,EcoCash CashIn from Chipo Ncube 0773222333 - shop sales,27.68,in,4059.98
+2026-12-05T18:30:06,EcoCash CashIn from Kudzai Ndlovu 0715666777 - shop sales,28.12,in,4088.10
+2026-12-05T18:46:54,EcoCash CashIn from Tendai Moyo 0772111222 - shop sales,32.40,in,4120.50
+2026-12-05T19:05:41,EcoCash CashIn from Farai Mutasa 0774555666 - shop sales,11.97,in,4132.47
